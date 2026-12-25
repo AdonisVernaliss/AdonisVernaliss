@@ -1,6 +1,18 @@
-[![Header](assets/fecffca8da882dd9cff8017441057984.gif)](https://readme-typing-svg.demolab.com?font=Josefin+Sans&size=40&color=00BC00&background=000000&center=true&vCenter=true&multiline=true&width=950&height=600&lines=01001110+01101001+01101000;+01101001+01101100+00100000;+01101000+01101001+01100011;+00101110+00100000+01001101;+01101111+01110010;+01101111+01101110)
+# Projects
 
-<h2></h2>
+| Project | Focus |
+| --- | --- |
+| [SOCWerk](https://github.com/AdonisVernaliss/socwerk) | Synthetic SOC investigations and detection engineering |
+| [SupplyGuard](https://github.com/AdonisVernaliss/SupplyGuard) | SBOM profile validation, vulnerability reports, and a SARIF CLI |
+| [Faultweaver](https://github.com/AdonisVernaliss/faultweaver) | Authorized web and API assessments with evidence and reports |
+| [Simple Intrusion Detection System](https://github.com/AdonisVernaliss/SimpleIntrusionDetectionSystem) | Live packet and PCAP analysis with structured alerts |
+| [ChainDrop Hunter](https://github.com/AdonisVernaliss/chaindrop-hunter) | Read-only checks for npm supply-chain compromise indicators |
+| [YTLoad](https://github.com/AdonisVernaliss/YTLoad) | Video, audio, captions, and metadata download workflows |
+| [False Quorum](https://github.com/AdonisVernaliss/false-quorum) | Multiplayer social-deduction games with an authoritative server |
+| [Protocol 150](https://github.com/AdonisVernaliss/live-action-spy-game) | Live-action spy games with NFC, QR codes, and host controls |
+| [ScreenMosaic](https://github.com/AdonisVernaliss/ScreenMosaic) | A shared display assembled from browser-connected screens |
+| [Simulations](https://github.com/AdonisVernaliss/simulations) | Interactive browser laboratories for physics and astronomy |
+| [Live Wallpaper](https://github.com/AdonisVernaliss/LiveWallpaper) | Native video wallpapers for macOS |
 
 ### 🛠 &nbsp;Tech Stack
 
@@ -23,29 +35,3 @@
 <br clear="right" />
 
 <h2></h2>
-
-### ⚙️ &nbsp;GitHub Analytics
-
-<p align="center">
-<a href="https://github.com/AdonisVernaliss">
-  <img height="180em" src="https://github-readme-stats-eight-theta.vercel.app/api?username=AdonisVernaliss&show_icons=true&theme=algolia&include_all_commits=true&count_private=true"/>
-  <img height="180em" src="https://github-readme-stats-eight-theta.vercel.app/api/top-langs/?username=AdonisVernaliss&layout=compact&langs_count=8&count_private=true&theme=algolia"/>
-</a>
-</p>
-
-<p align="center">
- <img width="600" src="assets/github-snake.svg" alt="snake"/>
-</p>
-
-<h2></h2>
-
-### 🤝🏻 &nbsp;Connect with Me
-
-<p align="center">
-<a href="https://a-vernalis.com/en"><img alt="A—Vernalis" src="https://img.shields.io/badge/A%E2%80%94VERNALIS-000000?style=for-the-badge&logo=googlechrome&logoColor=white"/></a>
-<a href="https://linkedin.com/in/a-v-b38776296"><img src="https://img.shields.io/badge/-AV-000000?style=for-the-badge&logo=Linkedin&logoColor=white"/></a>
-<a href="mailto:adonisvernalis3301@gmail.com"><img src="https://img.shields.io/badge/-adonisvernalis@gmail.com-000000?style=for-the-badge&logo=Gmail&logoColor=white"/></a>
-<a href="https://www.instagram.com/thisisbillgates/"><img src="https://img.shields.io/badge/AdonisVernaliss-000000?style=for-the-badge&logo=Instagram&logoColor=white"/></a>
-<a href="https://www.facebook.com/stephenhawking/"><img src="https://img.shields.io/badge/-AdonisVernaliss-000000?style=for-the-badge&logo=Facebook&logoColor=white"/></a>
-<a href="https://twitter.com/elonmusk"><img src="https://img.shields.io/badge/-AdonisVernaliss-000000?style=for-the-badge&logo=X&logoColor=white"/></a>
-</p>
