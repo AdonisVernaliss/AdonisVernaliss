@@ -1,18 +1,4 @@
-# Projects
-
-| Project | Focus |
-| --- | --- |
-| [SOCWerk](https://github.com/AdonisVernaliss/socwerk) | Synthetic SOC investigations and detection engineering |
-| [SupplyGuard](https://github.com/AdonisVernaliss/SupplyGuard) | SBOM profile validation, vulnerability reports, and a SARIF CLI |
-| [Faultweaver](https://github.com/AdonisVernaliss/faultweaver) | Authorized web and API assessments with evidence and reports |
-| [Simple Intrusion Detection System](https://github.com/AdonisVernaliss/SimpleIntrusionDetectionSystem) | Live packet and PCAP analysis with structured alerts |
-| [ChainDrop Hunter](https://github.com/AdonisVernaliss/chaindrop-hunter) | Read-only checks for npm supply-chain compromise indicators |
-| [YTLoad](https://github.com/AdonisVernaliss/YTLoad) | Video, audio, captions, and metadata download workflows |
-| [False Quorum](https://github.com/AdonisVernaliss/false-quorum) | Multiplayer social-deduction games with an authoritative server |
-| [Protocol 150](https://github.com/AdonisVernaliss/live-action-spy-game) | Live-action spy games with NFC, QR codes, and host controls |
-| [ScreenMosaic](https://github.com/AdonisVernaliss/ScreenMosaic) | A shared display assembled from browser-connected screens |
-| [Simulations](https://github.com/AdonisVernaliss/simulations) | Interactive browser laboratories for physics and astronomy |
-| [Live Wallpaper](https://github.com/AdonisVernaliss/LiveWallpaper) | Native video wallpapers for macOS |
+<img src="assets/fecffca8da882dd9cff8017441057984.gif" width="100%" alt="A crescent moon and stars above swirling clouds" />
 
 ### 🛠 &nbsp;Tech Stack
 
@@ -34,4 +20,18 @@
 
 <br clear="right" />
 
-<h2></h2>
+### Projects
+
+| Project | Focus |
+| --- | --- |
+| [SOCWerk](https://github.com/AdonisVernaliss/socwerk) | Synthetic SOC investigations and detection engineering |
+| [SupplyGuard](https://github.com/AdonisVernaliss/SupplyGuard) | SBOM profile validation, vulnerability reports, and a SARIF CLI |
+| [Faultweaver](https://github.com/AdonisVernaliss/faultweaver) | Authorized web and API assessments with evidence and reports |
+| [Simple Intrusion Detection System](https://github.com/AdonisVernaliss/SimpleIntrusionDetectionSystem) | Live packet and PCAP analysis with structured alerts |
+| [ChainDrop Hunter](https://github.com/AdonisVernaliss/chaindrop-hunter) | Read-only checks for npm supply-chain compromise indicators |
+| [YTLoad](https://github.com/AdonisVernaliss/YTLoad) | Video, audio, captions, and metadata download workflows |
+| [False Quorum](https://github.com/AdonisVernaliss/false-quorum) | Multiplayer social-deduction games with an authoritative server |
+| [Protocol 150](https://github.com/AdonisVernaliss/live-action-spy-game) | Live-action spy games with NFC, QR codes, and host controls |
+| [ScreenMosaic](https://github.com/AdonisVernaliss/ScreenMosaic) | A shared display assembled from browser-connected screens |
+| [Simulations](https://github.com/AdonisVernaliss/simulations) | Interactive browser laboratories for physics and astronomy |
+| [Live Wallpaper](https://github.com/AdonisVernaliss/LiveWallpaper) | Native video wallpapers for macOS |
