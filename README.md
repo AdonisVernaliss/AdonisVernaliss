@@ -20,7 +20,20 @@
 
 <br clear="right" />
 
-### Projects
+### ⚙️ &nbsp;GitHub Analytics
+
+<p align="center">
+<a href="https://github.com/AdonisVernaliss">
+  <img height="180em" src="https://github-readme-stats-eight-theta.vercel.app/api?username=AdonisVernaliss&show_icons=true&theme=algolia&include_all_commits=true&count_private=true"/>
+  <img height="180em" src="https://github-readme-stats-eight-theta.vercel.app/api/top-langs/?username=AdonisVernaliss&layout=compact&langs_count=8&count_private=true&theme=algolia"/>
+</a>
+</p>
+
+<p align="center">
+ <img width="600" src="assets/github-snake.svg" alt="snake"/>
+</p>
+
+### Cybersecurity Projects
 
 | Project | Focus |
 | --- | --- |
@@ -29,9 +42,12 @@
 | [Faultweaver](https://github.com/AdonisVernaliss/faultweaver) | Authorized web and API assessments with evidence and reports |
 | [Simple Intrusion Detection System](https://github.com/AdonisVernaliss/SimpleIntrusionDetectionSystem) | Live packet and PCAP analysis with structured alerts |
 | [ChainDrop Hunter](https://github.com/AdonisVernaliss/chaindrop-hunter) | Read-only checks for npm supply-chain compromise indicators |
-| [YTLoad](https://github.com/AdonisVernaliss/YTLoad) | Video, audio, captions, and metadata download workflows |
-| [False Quorum](https://github.com/AdonisVernaliss/false-quorum) | Multiplayer social-deduction games with an authoritative server |
-| [Protocol 150](https://github.com/AdonisVernaliss/live-action-spy-game) | Live-action spy games with NFC, QR codes, and host controls |
-| [ScreenMosaic](https://github.com/AdonisVernaliss/ScreenMosaic) | A shared display assembled from browser-connected screens |
-| [Simulations](https://github.com/AdonisVernaliss/simulations) | Interactive browser laboratories for physics and astronomy |
-| [Live Wallpaper](https://github.com/AdonisVernaliss/LiveWallpaper) | Native video wallpapers for macOS |
+| [Applied Cryptography](https://github.com/AdonisVernaliss/AppliedCryptography) | Educational examples of encryption, hashing, and message authentication |
+| [Quantum Cryptography](https://github.com/AdonisVernaliss/QuantumCryptography) | Simulations of BB84 and multi-party quantum key distribution |
+
+#### Forks
+
+| Fork | Focus |
+| --- | --- |
+| [pwneye](https://github.com/AdonisVernaliss/pwneye) | IP camera security assessment for authorized environments |
+| [Awesome OSINT](https://github.com/AdonisVernaliss/awesome-osint) | Curated resources for open-source intelligence |
